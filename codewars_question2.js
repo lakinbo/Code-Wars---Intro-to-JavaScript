@@ -13,7 +13,6 @@ function findAverage(array) {
   }
   else {return arraySum;
   }
-
 }
 
 
